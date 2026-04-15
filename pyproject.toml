@@ -1,0 +1,11 @@
+[project]
+name = "email-generation-assistant"
+version = "0.1.0"
+description = "LLM-powered email generation assistant comparing zero-shot and few-shot prompting strategies with custom evaluation metrics"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openai>=2.31.0",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.56.0",
+]

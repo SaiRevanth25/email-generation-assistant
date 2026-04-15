@@ -1,0 +1,14 @@
+[
+  {
+    "intent": "Follow up after meeting",
+    "facts": ["Met on Monday", "Discussed AI project", "Need feedback by Friday"],
+    "tone": "formal",
+    "email": "Subject: Follow-Up – AI Project Discussion (Monday Meeting)\n\nDear Sir,\n\nI hope you are doing well. I am writing to follow up on our meeting held on Monday, during which we discussed the AI project in detail.\n\nCould you please share your feedback by Friday so that we may proceed with the next steps in a timely manner?\n\nThank you for your time, and I look forward to hearing from you.\n\nBest regards,\n[Your Name]"
+  },
+  {
+    "intent": "Request deadline extension",
+    "facts": ["Assignment due tomorrow", "Medical emergency", "Need 2 extra days"],
+    "tone": "polite",
+    "email": "Subject: Request for Deadline Extension – Assignment Due Tomorrow\n\nDear Professor,\n\nI hope this message finds you well. I am writing to kindly request a two-day extension for the assignment currently due tomorrow.\n\nUnfortunately, I have been dealing with an unexpected medical emergency that has prevented me from completing the work to the standard I would expect of myself.\n\nI sincerely appreciate your understanding and hope you will be able to accommodate this request.\n\nWarm regards,\n[Your Name]"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "intent": "Follow up after interview",
+    "facts": ["Interviewed on 10th March", "Role: AI Engineer", "Excited about opportunity"],
+    "tone": "formal",
+    "reference": "Subject: Follow-Up – AI Engineer Interview (10th March)\n\nDear Hiring Team,\n\nI hope this message finds you well. I am writing to follow up on my interview for the AI Engineer position, which took place on 10th March.\n\nIt was a genuine pleasure speaking with the team and learning more about the work being done. The conversation only deepened my enthusiasm for the role, and I remain very excited about the opportunity to contribute to your organisation.\n\nPlease do not hesitate to reach out if any additional information or documentation is required from my end. I look forward to hearing from you regarding the next steps.\n\nThank you for your time and consideration.\n\nYours sincerely,\n[Your Name]"
+  },
+  {
+    "intent": "Request project update",
+    "facts": ["Project Alpha", "Deadline next week", "Need current status"],
+    "tone": "professional",
+    "reference": "Subject: Project Alpha – Status Update Request\n\nHi [Name],\n\nI hope you are doing well. I wanted to touch base regarding Project Alpha, as we are approaching the deadline next week.\n\nCould you please share a current status update at your earliest convenience? It would be helpful to understand where things stand so we can address any blockers and ensure we are on track for timely delivery.\n\nPlease let me know if there is anything I can do to support the team in the meantime.\n\nBest regards,\n[Your Name]"
+  },
+  {
+    "intent": "Meeting reschedule",
+    "facts": ["Meeting tomorrow", "Conflict with exam", "Suggest Friday"],
+    "tone": "polite",
+    "reference": "Subject: Request to Reschedule Tomorrow's Meeting\n\nDear [Name],\n\nI hope you are well. I am writing to kindly request a reschedule of our meeting originally set for tomorrow. Unfortunately, I have an exam conflict that I was not able to anticipate, and I would not want it to affect the quality of our discussion.\n\nWould Friday work for you instead? I am happy to accommodate a time that suits your schedule.\n\nI sincerely apologise for any inconvenience this may cause and truly appreciate your understanding.\n\nWarm regards,\n[Your Name]"
+  },
+  {
+    "intent": "Job application",
+    "facts": ["Applying for ML Intern", "Strong Python skills", "Experience in DL"],
+    "tone": "formal",
+    "reference": "Subject: Application for Machine Learning Intern Position\n\nDear Hiring Manager,\n\nI am writing to express my strong interest in the Machine Learning Intern position at your organisation. I believe my technical background makes me a compelling candidate for this role.\n\nI have developed strong proficiency in Python, which I have applied extensively across data processing, model development, and automation tasks. Additionally, I bring hands-on experience in deep learning, including designing and training neural networks for real-world applications.\n\nI am eager to bring these skills to your team and grow further within a professional setting. I have attached my résumé for your review and would welcome the opportunity to discuss my candidacy further.\n\nThank you for your time and consideration.\n\nYours sincerely,\n[Your Name]"
+  },
+  {
+    "intent": "Client follow-up",
+    "facts": ["Proposal sent last week", "Awaiting feedback", "Project timeline tight"],
+    "tone": "professional",
+    "reference": "Subject: Follow-Up: Proposal Submission – Action Required\n\nDear [Client Name],\n\nI hope you are having a productive week. I am following up on the proposal we submitted last week and wanted to check whether you have had the opportunity to review it.\n\nGiven the tight project timeline, your feedback at the earliest convenience would be greatly appreciated so we can move forward without delay and keep delivery on schedule.\n\nPlease do not hesitate to reach out with any questions or requests for clarification. We remain committed to delivering the best possible outcome for your team.\n\nBest regards,\n[Your Name]"
+  },
+  {
+    "intent": "Apology email",
+    "facts": ["Missed deadline", "Unexpected issue", "Working on fix"],
+    "tone": "empathetic",
+    "reference": "Subject: Sincere Apologies for the Missed Deadline\n\nDear [Name],\n\nI want to sincerely apologise for missing the recent deadline. I fully understand the impact this may have caused, and I take complete responsibility.\n\nAn unexpected issue arose that disrupted our planned workflow. While this was outside our control, I recognise it does not excuse the delay, and I am sorry for any inconvenience it has created.\n\nI want to assure you that I am actively working on a resolution and will have things back on track as quickly as possible. I will keep you updated on progress and ensure this does not happen again.\n\nThank you for your patience and understanding.\n\nWarm regards,\n[Your Name]"
+  },
+  {
+    "intent": "Request meeting",
+    "facts": ["Discuss collaboration", "Available this week", "Flexible timing"],
+    "tone": "professional",
+    "reference": "Subject: Meeting Request – Collaboration Discussion\n\nHi [Name],\n\nI hope this finds you well. I would love to set up a meeting this week to explore potential collaboration opportunities between our teams.\n\nI am available throughout the week and entirely flexible on timing, so please feel free to suggest whatever works best for your schedule. Even a brief 30-minute call would be a great starting point.\n\nLooking forward to connecting.\n\nBest regards,\n[Your Name]"
+  },
+  {
+    "intent": "Feedback request",
+    "facts": ["Submitted report", "Need suggestions", "Improve quality"],
+    "tone": "polite",
+    "reference": "Subject: Feedback Request on Submitted Report\n\nDear [Name],\n\nI hope you are doing well. I am reaching out to kindly request your feedback on the report I submitted recently.\n\nYour insights and suggestions would be invaluable to me as I look to improve the overall quality of my work. I would greatly appreciate any comments you may have, whether on structure, content, or presentation.\n\nThank you so much for taking the time — I truly value your perspective.\n\nWith warm regards,\n[Your Name]"
+  },
+  {
+    "intent": "Offer acceptance",
+    "facts": ["Accepting job offer", "Joining next month", "Grateful"],
+    "tone": "formal",
+    "reference": "Subject: Acceptance of Job Offer\n\nDear [Hiring Manager's Name],\n\nI am writing to formally confirm my acceptance of the job offer extended to me by your organisation. I am truly grateful for this opportunity and could not be more pleased to be joining the team.\n\nI am pleased to confirm that I will be able to commence the role next month, as discussed. Please do not hesitate to share any onboarding documentation or pre-joining requirements at your convenience.\n\nThank you once again for this opportunity. I look forward to contributing meaningfully and growing with the organisation.\n\nYours sincerely,\n[Your Name]"
+  },
+  {
+    "intent": "Reminder email",
+    "facts": ["Pending payment", "Due date passed", "Request immediate action"],
+    "tone": "urgent",
+    "reference": "Subject: URGENT: Overdue Payment – Immediate Action Required\n\nDear [Name],\n\nI am writing to bring to your immediate attention that a payment is currently outstanding on your account, and the due date has now passed.\n\nWe kindly but urgently request that this payment be settled as soon as possible to avoid any disruption to services or escalation of the matter. If you have already processed the payment, please disregard this notice and share the confirmation at your earliest convenience.\n\nShould you have any concerns or require assistance, please contact us immediately so we can resolve this promptly.\n\nRegards,\n[Your Name]"
+  }
+]
